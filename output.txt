@@ -1,0 +1,6 @@
+CSV Analysis Results
+Min Score: 55
+Max Score: 95
+Mean Score: 77.29
+Top Student: Alice with 95
+Lowest Student: Frank with 55
